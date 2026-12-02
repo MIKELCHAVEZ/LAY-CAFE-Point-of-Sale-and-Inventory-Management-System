@@ -30,7 +30,7 @@ export default function FormContainer({ form, editingId, saving, error, onChange
         maxLength={24}
         value={form.unit}
         onChange={onChange}
-        placeholder="pcs / kg / L"
+        placeholder="Serving"
       /></label>
     </div>
     <label>Minimum stock / reorder level<input

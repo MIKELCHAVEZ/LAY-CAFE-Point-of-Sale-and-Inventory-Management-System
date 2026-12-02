@@ -9,7 +9,7 @@ const empty = {
   name: '',
   category: 'Ingredient',
   quantity: '0',
-  unit: 'pcs',
+  unit: 'Serving',
   reorderLevel: '5'
 };
 const number = v => Number(v).toLocaleString('en-PH', { maximumFractionDigits: 3 });
